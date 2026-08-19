@@ -1,0 +1,10 @@
+from personaje import Personaje
+
+class Mago(Personaje):
+    
+    def __init__(self, nombre, nivel, vida, mana):
+        super().__init__(nombre, nivel, vida)
+        self.mana = mana
+
+    def atacar(self):
+        print(f"{self.nombre} lanza un hechizo")
